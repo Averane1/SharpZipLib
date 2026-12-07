@@ -27,7 +27,7 @@ Skip what clearly doesn't apply, but say you skipped it.
 5. **Current behaviour.** Which existing tests cover this area? What characterization tests are needed to pin today's behaviour, including the odd cases, before anything changes?
 6. **Design options.** At least two ways to do it, with the trade-off, and which one you recommend.
 7. **Tests for the change.** Which NUnit tests, in which `test/` folder and `[Category]`; do any write to disk (`CreatesTempFile`)?
-8. **Delivery.** Can it land in PRs under ~400 changed lines? If not, what's the sequence, and does each PR leave `master` green?
+8. **Delivery.** Can it land in PRs under ~400 changed lines? If not, what's the sequence, and does each PR leave `main` green?
 
 ## Output
 
