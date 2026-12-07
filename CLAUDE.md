@@ -34,7 +34,7 @@ dotnet test test/ICSharpCode.SharpZipLib.Tests -f net6.0 --filter "TestCategory=
 
 ## How to work here
 
-1. **Settle the design first.** Before writing code, state the plan, the files you'll touch and any public API impact, and wait for agreement on anything non-trivial.
+1. **Settle the design first.** Before writing code, state the plan, the files you'll touch and any public API impact, and wait for agreement on anything non-trivial. For non-trivial changes, use the `grill-design` skill (`.claude/skills/grill-design/`) to work through the design with the developer first.
 2. **Tests before refactors.** Add characterization tests that pin current behaviour, see them pass, then change the code.
 3. **Small PRs.** Keep each PR under ~400 changed lines and focused on one thing. Split larger work into a sequence.
 4. **Public API changes need explicit approval.** Don't rename, remove or change the signature of any `public` or `protected` member without it.
