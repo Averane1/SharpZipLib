@@ -50,6 +50,6 @@ Archive libraries are an attack surface. Take extra care with, and add tests for
 
 ## Repo rules
 
-- `origin` is `Averane1/SharpZipLib`. Open PRs against **origin's `master`**, never against `icsharpcode/SharpZipLib` (pushes to `upstream` are disabled).
+- `origin` is `Averane1/SharpZipLib`. Open PRs against **origin's `main`**, never against `icsharpcode/SharpZipLib` (pushes to `upstream` are disabled).
 - Don't edit release and CI plumbing (`appveyor*.yml`, `.github/workflows/release.yml`, `tools/`) unless asked.
 - Never commit secrets, tokens or test files containing personal data.
